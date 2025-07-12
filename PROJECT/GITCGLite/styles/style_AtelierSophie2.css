@@ -1,0 +1,180 @@
+/* For SamToki.github.io/GITCGLite */
+/* Released under GNU GPL v3 open source license. */
+/* © 2024 SAM TOKI STUDIO */
+
+/* This is a theme variant, so only colors along with few things are configured. */
+
+/* General */
+	/* Basics */
+		/* Game */
+		.HP, .Heal {
+			color: #008000;
+		}
+		.ProgbarFg.Shaped.HP .Shape {
+			fill: #A0FFA0;
+		}
+		.ProgbarFg.Shaped.HP.Low .Shape {
+			fill: #FFA0A0;
+		}
+		.Energy {
+			color: #A0A000;
+		}
+		.Energy .Shape {
+			fill: #FFFF40C0;
+		}
+		.ProgbarFg.Shaped.Energy .Shape {
+			fill: #FFFF40;
+		}
+		.Progbar.Shaped:has(.Energy.Charged) {
+			filter: drop-shadow(0 0 5px #FFFF40);
+		}
+		.Matching .Shape {
+			fill: #E8DBCCC0;
+		}
+		.Unaligned .Shape {
+			fill: #A0A0A0C0;
+		}
+		.Omni, .Physical {
+			color: #808080;
+		}
+		.Pyro {
+			color: #E86F2C;
+		}
+		.Pyro .Shape {
+			fill: #EC8850C0;
+		}
+		.Hydro {
+			color: #1BAEE9;
+		}
+		.Hydro .Shape {
+			fill: #4CC2F1C0;
+		}
+		.Anemo {
+			color: #58B697;
+		}
+		.Anemo .Shape {
+			fill: #6CCAABC0;
+		}
+		.Electro {
+			color: #B47FD1;
+		}
+		.Electro .Shape {
+			fill: #C89AE2C0;
+		}
+		.Dendro {
+			color: #8EAC30;
+		}
+		.Dendro .Shape {
+			fill: #A5C83BC0;
+		}
+		.Cryo {
+			color: #61BCD1;
+		}
+		.Cryo .Shape {
+			fill: #95D7E7C0;
+		}
+		.Geo {
+			color: #E79D09;
+		}
+		.Geo .Shape {
+			fill: #F7B635C0;
+		}
+
+/* Area specific */
+	/* Main */
+		/* Game */
+			/* Viewport */
+				/* Independent ctrls */
+					/* Cards */
+						/* Name on card */
+						.NameOnCard {
+							color: #291900; text-shadow: 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1;
+						}
+
+						/* Indicators on card */
+						.Card .Progbar > .Shape {
+							fill: #C0C0C0C0;
+						}
+
+						/* Character cards */
+							/* Character status */
+							.StatusText {
+								color: #291900; text-shadow: 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1;
+							}
+							.StatusText.DurationInRounds {
+								color: #0080C0;
+							}
+
+							/* Damage indicators */
+							.DamageIndicator {
+								text-shadow: 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1;
+							}
+
+							/* Spoken lines */
+							.SpokenLine {
+								filter: drop-shadow(0 0 0.5px #291900) drop-shadow(0 0 0.5px #291900) drop-shadow(0 0 0.5px #291900) drop-shadow(0 0 0.5px #291900);
+							}
+							.SpokenLine .Ctrl {
+								background-color: #E7DDD1;
+							}
+
+						/* Summons cards */
+						.Card .CtrlGroup .Duration .ProgbarText.DurationInRounds {
+							color: #0080C0;
+						}
+
+						/* Action cards */
+						.Card .CtrlGroup .Counter .Shape {
+							fill: #80C0FF;
+						}
+
+				/* Table */
+					/* Skill ctrl */
+					.SkillImage, .StatusImage {
+						filter: drop-shadow(0 0 2.5px #291900);
+					}
+					.CostIndicatorText {
+						color: #291900;
+					}
+
+			/* Floating ctrls */
+				/* Flash on high damage */
+				#ScreenFilter_GameFlashOnHighDamage.Physical {
+					background-color: #A0A0A080;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Pyro {
+					background-color: #EC885080;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Hydro {
+					background-color: #4CC2F180;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Anemo {
+					background-color: #6CCAAB80;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Electro {
+					background-color: #C89AE280;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Dendro {
+					background-color: #A5C83B80;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Cryo {
+					background-color: #95D7E780;
+				}
+				#ScreenFilter_GameFlashOnHighDamage.Geo {
+					background-color: #F7B63580;
+				}
+
+				/* Skill indicator */
+				#Ctnr_GameSkillIndicator span {
+					color: #291900; text-shadow: 0 0 5px #E7DDD1, 0 0 5px #E7DDD1, 0 0 5px #E7DDD1;
+				}
+
+				/* Info window */
+					/* Sections */
+						/* Content */
+						.InfoWindowContent {
+							border-bottom: 1px solid #29190040;
+						}
+						.InfoWindowTags .Ctrl.Box {
+							background-color: #F7E9E4;
+						}

@@ -93,7 +93,7 @@
 					/* Cards */
 						/* Name on card */
 						.NameOnCard {
-							color: #FFFFFF; text-shadow: 0 0 5px #000000, 0 0 5px #000000;
+							color: #EEE4D9; text-shadow: 0 0 5px #485267, 0 0 5px #485267;
 						}
 
 						/* Indicators on card */
@@ -104,7 +104,7 @@
 						/* Character cards */
 							/* Character status */
 							.StatusText {
-								color: #FFFFFF; text-shadow: 0 0 5px #000000, 0 0 5px #000000;
+								color: #EEE4D9; text-shadow: 0 0 5px #485267, 0 0 5px #485267;
 							}
 							.StatusText.DurationInRounds {
 								color: #FFFF00;
@@ -112,7 +112,7 @@
 
 							/* Damage indicators */
 							.DamageIndicator {
-								text-shadow: 0 0 5px #000000, 0 0 5px #000000, 0 0 5px #000000, 0 0 5px #000000;
+								text-shadow: 0 0 5px #485267, 0 0 5px #485267, 0 0 5px #485267, 0 0 5px #485267;
 							}
 
 							/* Spoken lines */
@@ -166,10 +166,10 @@
 					}
 					.SkillImage, .StatusImage {
 						border-radius: 50%;
-						filter: drop-shadow(0 0 2.5px #FFFFFF80);
+						filter: drop-shadow(0 0 2.5px #EEE4D980);
 					}
 					.CostIndicatorText {
-						color: #FFFFFF;
+						color: #EEE4D9;
 					}
 
 			/* Floating ctrls */
@@ -201,7 +201,7 @@
 
 				/* Skill indicator */
 				#Ctnr_GameSkillIndicator span {
-					color: #FFFFFF; text-shadow: 0 0 5px #000000, 0 0 5px #000000;
+					color: #EEE4D9; text-shadow: 0 0 5px #485267, 0 0 5px #485267;
 				}
 
 				/* Info window */
